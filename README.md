@@ -10,7 +10,8 @@
 3. 16 yrs old, dni if 21+.
 4. doubles please do not interact.
 5. boops okay, sitting with me/cuddling okay, ask b4 friending, often zoning out/offtab/afk.
-6. facty (FAA) & sandbag (JCC) selective yume.
+6. Again, always w2i otherwise I will NOT see your messages and I won’t be able to reply. I’m mainly off-tab.
+7. facty (FAA) & sandbag (JCC) selective yume.
 
 
 >                                               🪽
