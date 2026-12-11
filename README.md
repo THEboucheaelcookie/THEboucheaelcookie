@@ -1,4 +1,4 @@
-![Timothy Wright](IMG_4410.jpeg)
+![BC](IMG_4865.jpeg)
 
 
 
