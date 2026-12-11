@@ -10,7 +10,7 @@
 3. 18+, dni if under 15.
 4. doubles please do not interact.
 5. boops okay, sitting with me/cuddling okay, ask b4 friending, often zoning out/offtab/afk.
-6. facty selective yume.
+6. facty (FAA) & sandbag (JCC) selective yume.
 
 
 >                                               🪽
