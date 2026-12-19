@@ -4,7 +4,7 @@
 
 >                                            Camille
 
-__I DO NOT SUPPORT THE DEVS OF THE COOKIE RUN GAMES.__
+__I DO NOT SUPPORT THE CEO OF THE COOKIE RUN GAMES.__
 
 1. 4w5, 479, sx/sp.
 2. sys. do not ask who is fronting!
